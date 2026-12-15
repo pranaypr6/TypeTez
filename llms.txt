@@ -1,0 +1,30 @@
+# TypeTez
+
+TypeTez is a free Android app: a typing speed test for Indian government exams in English and Hindi. It uses each exam's time, speed and mistake limit from the notice and marks the typed text the way an examiner does (full and half mistakes).
+
+- Platform: Android. Coming soon on Google Play (in review, not yet available) (package com.typetez.app).
+- Price: free, with ads. No ad on the typing screen. No login, no subscription. Works offline.
+- 14 exam rules (11 read from official notices): SSC CHSL (LDC / JSA), SSC CHSL DEO (8,000), SSC CHSL DEO (15,000), SSC CGL DEST, RRB NTPC typing test, Delhi Police HC (Ministerial), CPCT (Madhya Pradesh), Allahabad High Court Group C, Bombay High Court Clerk, DSSSB LDC / Junior Assistant, EPFO SSA, ITBP HC (Ministerial), UPSSSC Junior Assistant, CRPF HC (Ministerial).
+- Marking: 5 key depressions = 1 word; mistakes = full + half/2; net WPM = (words - mistakes) / minutes; KDPH = key depressions / minutes x 60; error % = mistakes x 100 / words.
+- 120 English and 80 Hindi (Unicode) paragraphs. Works with a USB or Bluetooth keyboard. App language: English, Hindi, Telugu.
+- Not an official app. Not connected to SSC, RRB or any government body, exam board, commission or court.
+
+## Pages
+- Home: https://pranaypr6.github.io/TypeTez/
+- Typing speed required for government exams (table): https://pranaypr6.github.io/TypeTez/typing-speed-for-government-exams.html
+- How typing test marks are counted (WPM, KDPH, errors): https://pranaypr6.github.io/TypeTez/typing-test-marks-calculation.html
+- SSC CHSL typing test (LDC / JSA): https://pranaypr6.github.io/TypeTez/ssc-chsl-typing-test.html
+- SSC CHSL DEO skill test (8,000 KDPH): https://pranaypr6.github.io/TypeTez/ssc-chsl-deo-skill-test-8000.html
+- SSC CHSL DEO skill test (15,000 KDPH): https://pranaypr6.github.io/TypeTez/ssc-chsl-deo-skill-test-15000.html
+- SSC CGL DEST: https://pranaypr6.github.io/TypeTez/ssc-cgl-dest-typing-test.html
+- RRB NTPC typing test: https://pranaypr6.github.io/TypeTez/rrb-ntpc-typing-test.html
+- Delhi Police Head Constable (Ministerial) typing test: https://pranaypr6.github.io/TypeTez/delhi-police-head-constable-typing-test.html
+- CPCT typing test (Madhya Pradesh): https://pranaypr6.github.io/TypeTez/cpct-typing-test.html
+- Allahabad High Court Group C typing test: https://pranaypr6.github.io/TypeTez/allahabad-high-court-typing-test.html
+- Bombay High Court clerk typing test: https://pranaypr6.github.io/TypeTez/bombay-high-court-clerk-typing-test.html
+- DSSSB LDC / Junior Assistant typing test: https://pranaypr6.github.io/TypeTez/dsssb-ldc-typing-test.html
+- EPFO SSA typing test: https://pranaypr6.github.io/TypeTez/epfo-ssa-typing-test.html
+- ITBP Head Constable (Ministerial) typing test: https://pranaypr6.github.io/TypeTez/itbp-head-constable-typing-test.html
+- UPSSSC Junior Assistant typing test: https://pranaypr6.github.io/TypeTez/upsssc-junior-assistant-typing-test.html
+- CRPF Head Constable (Ministerial) typing test: https://pranaypr6.github.io/TypeTez/crpf-head-constable-typing-test.html
+- Privacy: https://pranaypr6.github.io/TypeTez/privacy.html
